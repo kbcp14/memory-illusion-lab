@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "n_rows": 9760,
+    "n_participants": 488,
+    "n_lure_words": 20,
+    "overall_false_recall_rate": 0.12920081967213115,
+    "studied_recall_rate_mean": 0.10723616803278689,
+    "studied_recall_rate_std": 0.1896779833576777,
+    "mean_list_length": 7.95,
+    "mean_n_lists_per_participant": 20.0,
+    "condition_distribution": {
+      "immediate": 4960,
+      "sleep": 2400,
+      "wake": 2400
+    },
+    "retention_distribution": {
+      "12h": 4800
+    },
+    "false_recall_by_condition_pct": {
+      "immediate": 12.76,
+      "sleep": 13.63,
+      "wake": 12.54
+    },
+    "false_recall_by_retention_pct": {
+      "12h": 13.08
+    }
+  },
+  "false_recall_by_condition": {
+    "immediate": 12.76,
+    "wake": 12.54,
+    "sleep": 13.63
+  },
+  "studied_recall_distribution": {
+    "mean": 10.723616803278688,
+    "std": 8.265044769075004,
+    "min": 0.625,
+    "max": 60.0
+  },
+  "top_lures_false_recall": {
+    "cold": 27.66,
+    "river": 18.24,
+    "chair": 17.42,
+    "doctor": 17.01,
+    "smoke": 16.19,
+    "sleep": 15.98,
+    "needle": 14.75,
+    "window": 14.55,
+    "sweet": 12.5,
+    "smell": 12.3,
+    "anger": 11.89,
+    "rough": 11.27,
+    "mountain": 10.86,
+    "city": 9.63,
+    "soft": 9.43
+  },
+  "serial_position_effect": {
+    "correlation": 0.3687098005764968
+  },
+  "class_balance": {
+    "n_false_recall_1": 1261,
+    "n_false_recall_0": 8499,
+    "imbalance_ratio": 6.739888977002379
+  }
+}

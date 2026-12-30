@@ -1,0 +1,70 @@
+{
+  "random_forest": {
+    "type": "sklearn.ensemble.RandomForestClassifier",
+    "class_weight": "balanced",
+    "random_state": 42,
+    "hyperparameters": "grid-searched on val F1",
+    "file": "random_forest_pre_recall.pkl"
+  },
+  "feedforward_nn": {
+    "type": "pytorch.FeedforwardNet",
+    "architecture": "Linear(d,64) → BatchNorm → ReLU → Dropout(0.3) → Linear(64,32) → ReLU → Dropout(0.2) → Linear(32,1)",
+    "loss": "BCEWithLogitsLoss with pos_weight",
+    "optimiser": "Adam lr=1e-3 weight_decay=1e-4",
+    "scheduler": "ReduceLROnPlateau patience=7 factor=0.5",
+    "early_stopping_patience": 15,
+    "file": "feedforward_pre_recall.pt"
+  },
+  "gru": {
+    "type": "pytorch.GRUFalseMemoryModel",
+    "architecture": "Embedding(vocab,50) → GRU(50,64,layers=2) → Dropout(0.3) → Linear(66,32) → ReLU → Linear(32,1)",
+    "embed_dim": 50,
+    "hidden_dim": 64,
+    "n_layers": 2,
+    "dropout": 0.3,
+    "max_seq_len": 8,
+    "loss": "BCEWithLogitsLoss with pos_weight",
+    "optimiser": "Adam lr=5e-4 weight_decay=1e-4",
+    "early_stopping_patience": 20,
+    "glove_init": "attempted (falls back to random if file missing)",
+    "file": "gru_pre_recall.pt"
+  },
+  "data": {
+    "dataset": "OSF DRM False Memory Study (Mak, 2024)",
+    "doi": "10.5334/jopd.98",
+    "n_participants": 488,
+    "n_drm_lists": 20,
+    "n_samples": 9760,
+    "target": "lure_recalled",
+    "class_imbalance_ratio": 6.74,
+    "train_participants": 340,
+    "val_participants": 74,
+    "test_participants": 74,
+    "split_method": "GroupShuffleSplit by participant_id",
+    "random_seed": 42
+  },
+  "pre_recall_features": [
+    "lure_word_enc",
+    "sleep_condition_code",
+    "is_delayed",
+    "list_length",
+    "n_lure_lists"
+  ],
+  "post_recall_features": [
+    "lure_word_enc",
+    "sleep_condition_code",
+    "is_delayed",
+    "list_length",
+    "n_lure_lists",
+    "studied_recall_rate",
+    "n_studied_recalled",
+    "mean_serial_position"
+  ],
+  "gru_sequence_features": [
+    "studied_words (space-separated string → word2idx → padded to len=8)"
+  ],
+  "gru_condition_features": [
+    "sleep_condition_code",
+    "is_delayed"
+  ]
+}

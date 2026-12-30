@@ -1,0 +1,202 @@
+{
+  "anger": [
+    "mad",
+    "fear",
+    "hate",
+    "rage",
+    "temper",
+    "fury",
+    "ire",
+    "wrath"
+  ],
+  "chair": [
+    "table",
+    "sit",
+    "legs",
+    "seat",
+    "couch",
+    "desk",
+    "recliner",
+    "sofa"
+  ],
+  "city": [
+    "town",
+    "crowded",
+    "state",
+    "capital",
+    "streets",
+    "subway",
+    "country",
+    "newyork"
+  ],
+  "cold": [
+    "hot",
+    "snow",
+    "warm",
+    "winter",
+    "ice",
+    "wet",
+    "frigid",
+    "chilly"
+  ],
+  "cup": [
+    "mug",
+    "saucer",
+    "tea",
+    "measuring",
+    "coaster",
+    "lid",
+    "handle",
+    "coffee"
+  ],
+  "doctor": [
+    "nurse",
+    "sick",
+    "lawyer",
+    "medicine",
+    "health",
+    "hospital",
+    "dentist",
+    "physician"
+  ],
+  "foot": [
+    "shoe",
+    "hand",
+    "toe",
+    "kick",
+    "sandals",
+    "soccer",
+    "yard",
+    "walk"
+  ],
+  "mountain": [
+    "hill",
+    "valley",
+    "climb",
+    "summit",
+    "top",
+    "molehill",
+    "peak",
+    "plain"
+  ],
+  "needle": [
+    "thread",
+    "pin",
+    "eye",
+    "sewing",
+    "sharp",
+    "point",
+    "prick",
+    "thimble"
+  ],
+  "river": [
+    "water",
+    "stream",
+    "lake",
+    "thames",
+    "boat",
+    "tide",
+    "swim",
+    "flow"
+  ],
+  "rough": [
+    "smooth",
+    "bumpy",
+    "road",
+    "tough",
+    "sandpaper",
+    "jagged",
+    "ready",
+    "coarse"
+  ],
+  "rubbish": [
+    "garbage",
+    "waste",
+    "can",
+    "refuse",
+    "sewage",
+    "bag",
+    "junk",
+    "trash"
+  ],
+  "sleep": [
+    "bed",
+    "rest",
+    "awake",
+    "tired",
+    "dream",
+    "wake",
+    "snooze",
+    "blanket"
+  ],
+  "slow": [
+    "fast",
+    "lethargic",
+    "stop",
+    "listless",
+    "snail",
+    "cautious",
+    "delay",
+    "traffic"
+  ],
+  "smell": [
+    "nose",
+    "breathe",
+    "sniff",
+    "aroma",
+    "hear",
+    "see",
+    "nostril",
+    "whiff"
+  ],
+  "smoke": [
+    "cigarette",
+    "puff",
+    "blaze",
+    "billows",
+    "pollution",
+    "ashes",
+    "cigar",
+    "chimney"
+  ],
+  "soft": [
+    "hard",
+    "light",
+    "pillow",
+    "plush",
+    "loud",
+    "cotton",
+    "fur",
+    "touch"
+  ],
+  "spider": [
+    "web",
+    "insect",
+    "bug",
+    "fright",
+    "fly",
+    "arachnid",
+    "crawl",
+    "tarantula"
+  ],
+  "sweet": [
+    "sour",
+    "candy",
+    "sugar",
+    "bitter",
+    "good",
+    "taste",
+    "tooth",
+    "nice"
+  ],
+  "window": [
+    "door",
+    "glass",
+    "pane",
+    "shade",
+    "ledge",
+    "sill",
+    "house",
+    "open"
+  ]
+}

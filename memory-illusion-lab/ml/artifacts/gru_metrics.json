@@ -1,0 +1,50 @@
+{
+  "model": "gru",
+  "training_time_seconds": 63.586872816085815,
+  "pre_recall": {
+    "model": "gru",
+    "setting": "pre_recall",
+    "epochs_trained": 24,
+    "glove_used": false,
+    "n_params": 58509,
+    "val": {
+      "accuracy": 0.5986486486486486,
+      "roc_auc": 0.6095411518839511,
+      "pr_auc": 0.18650889021215888,
+      "f1": 0.2860576923076923,
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.503123939037323,
+      "confusion_matrix": [
+        [
+          767,
+          509
+        ],
+        [
+          85,
+          119
+        ]
+      ]
+    },
+    "test": {
+      "accuracy": 0.5925675675675676,
+      "roc_auc": 0.6103828852855415,
+      "pr_auc": 0.17984303731056545,
+      "f1": 0.23767383059418457,
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.503123939037323,
+      "confusion_matrix": [
+        [
+          783,
+          525
+        ],
+        [
+          78,
+          94
+        ]
+      ]
+    }
+  },
+  "note": "GRU is trained on pre-recall features only. Post-recall analysis (studied_recall_rate) is covered by RF and FFNN."
+}

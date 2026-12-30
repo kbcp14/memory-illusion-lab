@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lavenderGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Nodes -->
+  <circle cx="80" cy="150" r="8" fill="#A78BFA"/>
+  <circle cx="200" cy="50" r="8" fill="#67E8F9"/>
+  <circle cx="320" cy="150" r="8" fill="#A78BFA"/>
+  <circle cx="200" cy="250" r="8" fill="#67E8F9"/>
+  <circle cx="140" cy="100" r="6" fill="#A78BFA"/>
+  <circle cx="260" cy="100" r="6" fill="#67E8F9"/>
+  <circle cx="140" cy="200" r="6" fill="#67E8F9"/>
+  <circle cx="260" cy="200" r="6" fill="#A78BFA"/>
+  <!-- Connections -->
+  <path d="M80 150 C120 120, 160 80, 200 50" stroke="url(#lavenderGlow)" stroke-width="2" fill="none"/>
+  <path d="M200 50 C240 80, 280 120, 320 150" stroke="url(#cyanGlow)" stroke-width="2" fill="none"/>
+  <path d="M320 150 C280 180, 240 220, 200 250" stroke="url(#lavenderGlow)" stroke-width="2" fill="none"/>
+  <path d="M200 250 C160 220, 120 180, 80 150" stroke="url(#cyanGlow)" stroke-width="2" fill="none"/>
+  <path d="M140 100 C180 120, 220 120, 260 100" stroke="url(#lavenderGlow)" stroke-width="1.5" fill="none"/>
+  <path d="M260 100 C280 150, 280 150, 260 200" stroke="url(#cyanGlow)" stroke-width="1.5" fill="none"/>
+  <path d="M260 200 C220 220, 180 220, 140 200" stroke="url(#lavenderGlow)" stroke-width="1.5" fill="none"/>
+  <path d="M140 200 C120 150, 120 150, 140 100" stroke="url(#cyanGlow)" stroke-width="1.5" fill="none"/>
+</svg>
